@@ -1,0 +1,8 @@
+mkdir - I used to create my folders
+touch  I used to create my files
+cd .. used to go back to my folders and files
+cd used to change my directory
+the command was correct since the file opened withits contents according to the instructions.
+moving is different because your are changing destinations,copying your making the same copy to another destination
+you can not name a file that does not exist it will show an error
+you can't delete it already has files and before deleting everything the system has to be sure.
